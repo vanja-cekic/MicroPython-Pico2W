@@ -9,6 +9,7 @@ UNIT = 0.3
 
 # Mini test blinking LED
 led = Pin("LED", Pin.OUT)
+led.off()
 
 # Turn on and off LED
 # led.value(1)
@@ -52,9 +53,9 @@ def dot():
     sleep(UNIT)
 
 def dash():
-    led.value(1)
+    red.value(1)
     sleep(UNIT * 3)
-    led.value(0)
+    red.value(0)
     sleep(UNIT)
 
 def latter_gap():
